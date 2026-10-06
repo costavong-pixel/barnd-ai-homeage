@@ -212,6 +212,7 @@ footer { padding: 38px 0; color: var(--muted); background: white; border-top: 1p
   .lead { font-size: 1.125rem; line-height: 1.6; }
   .hero { padding: 56px 0 52px; }
   .hero.compact { padding: 52px 0 48px; }
+  .hero.compact:not(:has(.badge)) .eyebrow:before { display: table; margin-bottom: 14px; }
   .hero-art { min-height: 0; width: 100%; max-width: 100%; margin-top: 20px; }
   .product-preview { max-width: 100%; padding: 14px; transform: none; }
   .preview-top { flex-wrap: wrap; gap: 10px; }
